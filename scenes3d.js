@@ -77,7 +77,7 @@ function keyboard(host) {
     ['ISO\n9001', 'Système de management de la qualité', 'v'], ['ISO\n14001', 'Management environnemental', 'v'],
     ['ISO\n15189', 'Qualité des laboratoires médicaux', 'v'], ['Audit', 'Audit interne et conformité réglementaire', 'vd'],
     ['EVRP', 'Évaluation des risques professionnels', 'sun'], ['CAPA', 'Actions correctives et préventives', 'sun'],
-    ['FDS', 'Fiches de données de sécurité, gestion documentaire', 'vl'], ['Accré-\nditation', 'Préparation de l’habilitation et des accréditations', 'vd'],
+    ['ISO\n45001', 'Santé et sécurité au travail', 'vl'], ['Accré-\nditation', 'Préparation de l’habilitation et des accréditations', 'vd'],
     ['DASRI', 'Gestion des déchets biomédicaux', 'vl'], ['GIRE', 'Gestion intégrée des ressources en eau', 'v'],
     ['SIG', 'Systèmes d’information géographique', 'sun'], ['RSE', 'RSE et durabilité', 'vl'],
     ['KPI', 'Cadres d’indicateurs et tableaux de bord', 'vd'], ['S&E', 'Suivi-évaluation et reporting', 'v'],

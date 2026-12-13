@@ -486,6 +486,32 @@ html[data-theme="dark"] .job h3,html[data-theme="dark"] .case h3{color:var(--ink
   .deg{padding:22px;border-radius:22px}
 }
 
+
+/* ===== v6 : libellé, leadership, savoir-être ===== */
+.cover h1 .thin2{display:block;font-size:clamp(15px,1.4vw,19px);font-weight:600;color:var(--v);letter-spacing:.01em;margin-top:8px}
+html[data-theme="dark"] .cover h1 .thin2{color:var(--v-m)}
+.people{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:20px;margin-top:28px}
+.lead-box,.soft-box{border-radius:28px;padding:clamp(22px,3vw,34px)}
+.lead-box{background:linear-gradient(160deg,#4A1D96,#6C2BD9);color:#fff}
+.soft-box{background:var(--bg);border:1.5px solid var(--line)}
+.people .k{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--sun)}
+.soft-box .k{color:var(--v)}
+.lead-box h3{font-size:clamp(21px,2.2vw,26px);color:#fff;margin:8px 0 18px}
+.lead-box ul{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.lead-box li{display:grid;gap:3px;padding:13px 0 13px 26px;border-top:1px solid #ffffff26;position:relative}
+.lead-box li:before{content:"";position:absolute;left:2px;top:19px;width:10px;height:10px;border-radius:3px;background:var(--sun);transform:rotate(45deg)}
+.lead-box li b{font-size:15.5px}.lead-box li span{font-size:13.5px;color:#DCCFFF}
+.soft-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.soft-grid div{display:flex;align-items:center;gap:12px;background:var(--surface);border-radius:16px;padding:12px 14px;border:1px solid var(--line);transition:transform .2s,border-color .2s}
+.soft-grid div:hover{transform:translateY(-2px);border-color:var(--v)}
+.soft-grid i{flex:none;font-style:normal;font-size:12px;font-weight:800;color:var(--v);background:var(--v-l);width:32px;height:32px;border-radius:10px;display:grid;place-items:center}
+.soft-grid b{font-size:14.5px;line-height:1.3}
+.langs{margin:16px 0 0;font-size:14px;font-weight:600;color:var(--ink)}
+.langs span{display:inline-block;margin-right:10px;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#1D1530;background:var(--sun);padding:4px 9px;border-radius:999px}
+@media (max-width:900px){.people{grid-template-columns:1fr}}
+@media (max-width:460px){.soft-grid div{padding:10px;gap:8px}.soft-grid i{width:26px;height:26px;font-size:11px}.soft-grid b{font-size:13px}}
+@media (max-width:340px){.soft-grid{grid-template-columns:1fr}}
+
 /* ===== Scènes 3D ===== */
 [data-3d]{display:none}
 html.has3d [data-3d]{display:grid}
@@ -567,7 +593,7 @@ html.has3d [data-3d]{display:grid}
   <div class="wrap">
     <div class="cover-txt">
       <span class="kick">Portfolio</span>
-      <h1 id="hero-title"><span class="big">Marietou <em>Diop</em></span><span class="thin">Spécialiste QHSE & Data</span></h1>
+      <h1 id="hero-title"><span class="big">Marietou <em>Diop</em></span><span class="thin">Spécialiste Qualité & Environnement</span><span class="thin2">Suivi-évaluation · Data intelligence · IT</span></h1>
       <p class="role">Data analyst — suivi-évaluation & digitalisation</p>
       <i class="bar" aria-hidden="true"></i>
       <p class="tagline">Management de la qualité, environnement, suivi-évaluation et digitalisation des processus.</p>
@@ -576,7 +602,7 @@ html.has3d [data-3d]{display:grid}
         <a class="btn btn-ghost js-cv" href="#">Télécharger mon CV <svg aria-hidden="true"><use href="#dl"/></svg></a>
       </div>
       <ul class="proofs" aria-label="Repères">
-        <li><b>Institut Pasteur de Dakar</b><span>DPC · DRO</span></li>
+        <li><b>Institut Pasteur de Dakar</b><span>Actuellement · DPC</span></li>
         <li><b>ISO 9001 & 14001</b><span>Certifiée</span></li>
         <li><b>2 × 1<sup>er</sup> prix</b><span>UNESCO · Rio Digital</span></li>
       </ul>
@@ -616,20 +642,20 @@ html.has3d [data-3d]{display:grid}
     <aside class="idcard reveal">
       <div class="idphoto"><img src="photo.jpg" alt="" width="400" height="500" loading="lazy"></div>
       <h3><svg aria-hidden="true"><use href="#i-user"/></svg>Qui suis-je</h3>
-      <p>Spécialiste QHSE, environnement et data, je travaille à l'Institut Pasteur de Dakar, d'abord en qualité-HSE puis en suivi-évaluation et digitalisation. Mon profil est hybride : je comprends les exigences du terrain et des normes ISO, et je conçois les outils numériques qui permettent de les piloter.</p>
+      <p>Spécialiste qualité, environnement, suivi-évaluation et data intelligence, je travaille actuellement à l'Institut Pasteur de Dakar, d'abord en qualité-HSE puis en suivi-évaluation et digitalisation. Mon profil est hybride : je comprends les exigences du terrain et des normes ISO, et je conçois les outils numériques qui permettent de les piloter.</p>
       <h3><svg aria-hidden="true"><use href="#i-shield"/></svg>Ma philosophie</h3>
       <p>Une exigence n'a de valeur que si elle devient un geste quotidien. Je structure les processus, je mesure, puis je digitalise pour que la qualité, la sécurité et la performance deviennent naturelles pour les équipes.</p>
     </aside>
     <div class="about-main reveal">
-      <div class="name-band"><h2 id="about-title">Marietou Diop</h2><p>Qualité · HSE · Environnement · Suivi-évaluation · Data · Digitalisation</p></div>
+      <div class="name-band"><h2 id="about-title">Marietou Diop</h2><p>Qualité · Environnement · Suivi-évaluation · Data intelligence · IT</p></div>
       <div class="pillars3">
-        <div><svg aria-hidden="true"><use href="#i-shield"/></svg><h3>Management de la qualité</h3><p>SMQ ISO 9001, 14001 et 15189, audits internes, conformité, documentation, accréditation.</p></div>
+        <div><svg aria-hidden="true"><use href="#i-shield"/></svg><h3>Management de la qualité</h3><p>Normes ISO 9001, 14001, 45001 et 15189, audits, conformité, documentation, accréditation.</p></div>
         <div><svg aria-hidden="true"><use href="#i-leaf"/></svg><h3>Environnement & HSE</h3><p>Déchets biomédicaux, évaluation des risques, gestion de l'eau, analyse environnementale.</p></div>
         <div><svg aria-hidden="true"><use href="#i-db"/></svg><h3>Data, IT & digitalisation</h3><p>Suivi-évaluation, intelligence des données, tableaux de bord, applications métier.</p></div>
       </div>
       <div class="facts">
-        <div><strong>15+</strong><span>audits et inspections internes conduits</span></div>
-        <div><strong>−30 %</strong><span>de non-conformités documentaires</span></div>
+        <div><strong>2</strong><span>audits externes préparés : ANAQ-Sup et 3FPT</span></div>
+        <div><strong>6</strong><span>modules du tableau de bord stratégique DRO</span></div>
         <div><strong>5</strong><span>certifications professionnelles</span></div>
         <div><strong>2</strong><span>premiers prix de hackathons</span></div>
       </div>
@@ -671,12 +697,30 @@ html.has3d [data-3d]{display:grid}
           <h3>Assistante qualité QHSE — SMQ & conformité réglementaire</h3>
           <p class="sum">Déploiement et amélioration continue du système de management de la qualité en laboratoire à haute exigence (ISO 9001:2015 et 15189).</p>
           <ul class="ticks">
-            <li>15+ audits et inspections internes (équipements, documentation, conformité HSE), <b>non-conformités documentaires réduites de 30 %</b></li>
+            <li>Préparation et appui aux <b>audits ANAQ-Sup et 3FPT</b></li>
+            <li>Mise en place d'<b>outils de suivi et de KPI pour les processus</b> : tableau de bord stratégique, programme d'audits, non-conformités, EPI</li>
+            <li>Appui à la <b>digitalisation des processus</b> et harmonisation de la base documentaire</li>
             <li>Cartographie des risques chimiques, biologiques et incendie (EVRP) et plans CAPA, <b>zéro incident majeur</b> enregistré</li>
             <li>Standardisation des procédures QHSE, FDS et protocoles DASRI ; préparation des audits ISO 9001:2015 et 15189</li>
-            <li>Inspections terrain, registres de sécurité et d'équipements ; conception d'une suite d'outils numériques (tableau de bord stratégique, audits, non-conformités, EPI)</li>
           </ul>
-          <div class="tags"><span>ISO 9001</span><span>ISO 15189</span><span>EVRP</span><span>CAPA</span><span>DASRI</span><span>KPI</span></div>
+          <div class="tags"><span>ISO 9001</span><span>ISO 15189</span><span>ANAQ-Sup</span><span>3FPT</span><span>KPI</span><span>Digitalisation</span><span>EVRP</span><span>CAPA</span></div>
+        </div>
+      </article>
+      <article class="job reveal">
+        <div class="job-side">
+          <span class="when">Août – oct. 2025</span>
+          <span class="org">Institut Pasteur de Dakar</span>
+        </div>
+        <div class="job-main">
+          <h3>Assistante HSE</h3>
+          <p class="sum">Appui au dispositif santé, sécurité et environnement sur le terrain.</p>
+          <ul class="ticks">
+            <li>Appui aux <b>inspections HSE de terrain</b> et rapports de visites de site</li>
+            <li>Affichage des <b>consignes de sécurité</b></li>
+            <li>Inspections suite à accidents (incendie)</li>
+            <li>Maintenance et <b>mise en conformité des extincteurs</b></li>
+          </ul>
+          <div class="tags"><span>HSE</span><span>Inspections</span><span>Sécurité incendie</span><span>Rapports de visite</span></div>
         </div>
       </article>
       <article class="job reveal">
@@ -759,16 +803,41 @@ html.has3d [data-3d]{display:grid}
       <div><p>Comprendre le terrain, structurer les processus, puis concevoir les outils numériques qui les rendent pilotables.</p><span>Qualité · Environnement · Data · IT</span></div>
     </div>
     <div class="skills reveal">
-      <article class="sk solid"><svg aria-hidden="true"><use href="#i-shield"/></svg><h3>Management de la qualité & QHSE</h3><ul><li>SMQ ISO 9001, 14001 et 15189</li><li>Audit interne et conformité réglementaire</li><li>Évaluation des risques (EVRP), plans CAPA</li><li>Gestion documentaire, FDS, accréditation</li></ul></article>
+      <article class="sk solid"><svg aria-hidden="true"><use href="#i-shield"/></svg><h3>Management de la qualité & QHSE</h3><ul><li>ISO 9001, 14001, 45001 et 15189</li><li>Audit interne et conformité réglementaire</li><li>Évaluation des risques (EVRP), plans CAPA</li><li>Gestion documentaire, FDS, accréditation</li></ul></article>
       <article class="sk"><svg aria-hidden="true"><use href="#i-leaf"/></svg><h3>Environnement & gestion des risques</h3><ul><li>Gestion des déchets biomédicaux (DASRI)</li><li>Analyse environnementale et risques industriels</li><li>Gestion intégrée des ressources en eau</li><li>Prélèvements terrain, SIG / ArcGIS</li></ul></article>
       <article class="sk"><svg aria-hidden="true"><use href="#i-chart"/></svg><h3>Suivi-évaluation & data</h3><ul><li>Cadres d'indicateurs et reporting</li><li>Analyse de données : Python, R, SQL, Excel avancé</li><li>Tableaux de bord : Power BI, web</li><li>Intelligence artificielle appliquée</li></ul></article>
       <article class="sk"><svg aria-hidden="true"><use href="#i-db"/></svg><h3>IT & digitalisation des processus</h3><ul><li>Applications métier : Power Apps, Dataverse, Apps Script</li><li>Développement web : HTML, CSS, JavaScript</li><li>Cahiers des charges et cadrage de projets</li><li>SharePoint, Firebase, React, Flask</li></ul></article>
     </div>
-    <div class="soft reveal"><span class="lbl">Savoir-être</span><span>Leadership</span><span>Coordination de projets (méthode AFD)</span><span>Formation et mentorat</span><span>Animation d'ateliers</span><span>Prise de parole</span><span>Français C2 · Wolof natif · Anglais B1/B2</span></div>
+    <div class="people reveal">
+      <div class="lead-box">
+        <span class="k">Leadership & engagement</span>
+        <h3>Une leader étudiante engagée</h3>
+        <ul>
+          <li><b>Présidente de la Commission pédagogique</b><span>Amicale des étudiants de l'UAM</span></li>
+          <li><b>Membre du Conseil d'administration</b><span>CROUS-D</span></li>
+          <li><b>Leader des étudiants de l'UAM</b><span>Conseil et accompagnement des plus jeunes étudiants</span></li>
+          <li><b>Ambassadrice Femmes & carrières STEM</b><span>Institut Pasteur de Dakar · 100+ étudiantes sensibilisées</span></li>
+        </ul>
+      </div>
+      <div class="soft-box">
+        <span class="k">Savoir-être</span>
+        <div class="soft-grid">
+          <div><i>01</i><b>Leadership & initiative</b></div>
+          <div><i>02</i><b>Coordination & travail en équipe</b></div>
+          <div><i>03</i><b>Communication écrite et orale</b></div>
+          <div><i>04</i><b>Rigueur & organisation</b></div>
+          <div><i>05</i><b>Autonomie sous pression</b></div>
+          <div><i>06</i><b>Esprit de synthèse</b></div>
+          <div><i>07</i><b>Adaptabilité</b></div>
+          <div><i>08</i><b>Créativité</b></div>
+        </div>
+        <p class="langs"><span>Langues</span>Français C2 · Wolof natif · Anglais B1/B2</p>
+      </div>
+    </div>
     <div class="lab3d reveal" data-3d>
       <figure class="panel3d">
         <figcaption><span class="k">Compétences</span><b>Le clavier des expertises</b><small>Survolez ou touchez une touche</small></figcaption>
-        <div class="stage3d kbd" id="kbd3d"><canvas aria-label="Clavier 3D des compétences : ISO 9001, ISO 14001, ISO 15189, audit, EVRP, CAPA, FDS, accréditation, DASRI, GIRE, SIG, RSE, KPI, suivi-évaluation, méthode AFD, cahiers des charges" role="img"></canvas><div class="tip3d" aria-live="polite"></div></div>
+        <div class="stage3d kbd" id="kbd3d"><canvas aria-label="Clavier 3D des compétences : ISO 9001, ISO 14001, ISO 15189, ISO 45001, audit, EVRP, CAPA, accréditation, DASRI, GIRE, SIG, RSE, KPI, suivi-évaluation, méthode AFD, cahiers des charges" role="img"></canvas><div class="tip3d" aria-live="polite"></div></div>
       </figure>
       <figure class="panel3d">
         <figcaption><span class="k">Outils</span><b>Ma boîte à outils</b><small>Approchez la souris des bulles</small></figcaption>
@@ -892,13 +961,13 @@ var API_URL = 'https://script.google.com/macros/s/AKfycbwN0sB2-nrtsB94bR-5QDH3AS
       tools: ['Power Apps', 'Dataverse', 'Suivi-évaluation', 'Gestion de projet']
     },
     {
-      id: 'smq', featured: true, key: ['−30 %', 'de non-conformités documentaires'], cats: ['qual'], tag: 'Qualité & QHSE',
+      id: 'smq', featured: true, key: ['2', 'audits externes préparés : ANAQ-Sup et 3FPT'], cats: ['qual'], tag: 'Qualité & QHSE',
       title: 'Système de management de la qualité et conformité HSE',
       org: 'Institut Pasteur de Dakar · DRO', period: 'Avr. – oct. 2025',
       problem: 'Maintenir et améliorer le SMQ d\'un laboratoire à haute exigence et préparer les audits ISO 9001:2015 et ISO 15189.',
-      overview: ['Pilotage du déploiement et de l\'amélioration continue du SMQ', 'Audits et inspections internes : équipements, documentation, conformité HSE', 'Standardisation des procédures QHSE, des FDS et des protocoles DASRI'],
+      overview: ['Pilotage du déploiement et de l\'amélioration continue du SMQ', 'Préparation et appui aux audits ANAQ-Sup et 3FPT', 'Outils de suivi et KPI pour les processus, digitalisation et harmonisation documentaire', 'Standardisation des procédures QHSE, des FDS et des protocoles DASRI'],
       challenges: [['Risques', 'Risques chimiques, biologiques et incendie cartographiés (EVRP)'], ['Actions', 'Plans CAPA formalisés et suivis'], ['Pilotage', 'Tableaux de bord KPI déployés']],
-      outcomes: [['15+', 'audits et inspections internes', 75], ['−30 %', 'de non-conformités documentaires', 30], ['0', 'incident majeur enregistré', 100]],
+      outcomes: [['2', 'audits externes préparés : ANAQ-Sup et 3FPT', 70], ['6', 'modules du tableau de bord stratégique', 60], ['0', 'incident majeur enregistré', 100]],
       tools: ['ISO 9001', 'ISO 15189', 'EVRP', 'CAPA', 'Excel', 'Python']
     },
     {
