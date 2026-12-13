@@ -416,6 +416,76 @@ html[data-theme="dark"] .menu a.active{color:#fff}
 /* Apparitions échelonnées */
 .reveal{transition-timing-function:cubic-bezier(.2,.7,.2,1)}
 
+
+/* ===== Finitions v5 : design affiné ===== */
+.orb{display:none}
+.cover h1{margin:0}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--v);margin-bottom:18px}
+.kick:before{content:"";width:28px;height:3px;border-radius:3px;background:var(--sun)}
+.cover h1 .big{text-transform:none;color:var(--ink);font-size:clamp(48px,6.4vw,92px);letter-spacing:-.045em;line-height:.98;margin:0}
+.cover h1 .big em{font-style:normal;color:var(--v)}
+html[data-theme="dark"] .cover h1 .big{color:var(--ink)}html[data-theme="dark"] .cover h1 .big em{color:var(--v-m)}
+.cover h1 .thin{font-size:clamp(22px,2.4vw,32px);font-weight:400;color:var(--mute);margin-top:14px;letter-spacing:-.02em}
+.role{display:inline-block;margin-top:18px;font-size:14.5px;font-weight:700;color:var(--v-d);background:var(--v-l);padding:7px 14px;border-radius:999px}
+html[data-theme="dark"] .role{color:#D9CCFF}
+.bar{margin:26px 0 18px}
+.proofs{list-style:none;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0;margin:40px 0 0;padding:0}
+.proofs li{padding:2px 20px;border-left:1px solid var(--line);display:grid;gap:2px}
+.proofs li:first-child{padding-left:0;border-left:0}
+.proofs b{white-space:nowrap;font-size:15.5px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+.proofs span{font-size:12.5px;color:var(--mute);font-weight:600}
+.float{position:absolute;z-index:3;display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:16px;background:rgb(255 255 255 / .92);backdrop-filter:blur(10px);color:#1D1530;font-size:13.5px;font-weight:700;box-shadow:0 18px 40px -18px rgb(40 10 90 / .55);animation:floaty 6s ease-in-out infinite}
+.float.f1{left:-4%;bottom:16%}
+.float.f1 i{width:9px;height:9px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 4px rgb(34 197 94 / .2)}
+.float.f2{right:-2%;top:12%;animation-delay:-3s}
+.float.f2 b{background:var(--sun);color:#1D1530;font-size:11px;font-weight:800;padding:3px 7px;border-radius:7px}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.float{animation:none}}
+/* titres : moins de violet, plus de contraste */
+.ttl{color:var(--ink)}
+html[data-theme="dark"] .ttl{color:var(--ink)}
+.ttl:after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:var(--sun);margin-top:14px}
+.job h3,.case h3,.deg h3{color:var(--ink)}
+html[data-theme="dark"] .job h3,html[data-theme="dark"] .case h3{color:var(--ink)}
+.job .org{color:var(--v);font-weight:800}
+.job .sum{font-size:15.5px}
+.ticks li{line-height:1.6}
+.when{letter-spacing:.01em}
+/* formation */
+.deg{border:1.5px solid transparent}
+.deg:hover{border-color:var(--v-l)}
+.deg.main{background:linear-gradient(180deg,var(--v-l),var(--bg) 55%)}
+/* projets */
+.case{transition:box-shadow .3s,border-color .3s}
+.case:hover{box-shadow:var(--shadow)}
+/* ===== Mobile ===== */
+@media (max-width:920px){
+  .cover-art{width:min(62%,280px);margin-top:18px}
+  .float{font-size:12px;padding:8px 12px}
+  .float.f1{left:-14%;bottom:8%}.float.f2{right:-14%;top:6%}
+  .cover-txt{padding-bottom:36px}
+}
+@media (max-width:700px){
+  .section{padding-block:28px}
+  .lede,.tagline{font-size:16px}
+  .ttl{font-size:30px}
+  .ttl:after{width:44px;margin-top:10px}
+  .cover h1 .big{font-size:46px}
+  .proofs{grid-template-columns:1fr 1fr;row-gap:14px;margin-top:30px}
+  .proofs li:nth-child(3){padding-left:0;border-left:0}
+  .jobs{padding-left:28px}
+  .jobs::before{left:7px}
+  .job::before{left:-28px;width:16px;height:16px}
+  .job-main h3{font-size:20px}
+  .ticks li{font-size:15px}
+  .filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;border-radius:16px;margin-inline:-10px;padding-inline:10px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent)}
+  .filters::-webkit-scrollbar{display:none}
+  .filters button{flex:none;min-height:40px;font-size:14px;padding:0 14px}
+  .case{padding:18px;border-radius:24px}
+  .case h3{font-size:22px}
+  .deg{padding:22px;border-radius:22px}
+}
+
 /* ===== Scènes 3D ===== */
 [data-3d]{display:none}
 html.has3d [data-3d]{display:grid}
@@ -496,22 +566,27 @@ html.has3d [data-3d]{display:grid}
   <div class="band" aria-hidden="true"></div>
   <div class="wrap">
     <div class="cover-txt">
-      <h1 id="hero-title"><span class="thin">Spécialiste QHSE & Data</span><span class="big">Portfolio</span></h1>
+      <span class="kick">Portfolio</span>
+      <h1 id="hero-title"><span class="big">Marietou <em>Diop</em></span><span class="thin">Spécialiste QHSE & Data</span></h1>
+      <p class="role">Data analyst — suivi-évaluation & digitalisation</p>
       <i class="bar" aria-hidden="true"></i>
       <p class="tagline">Management de la qualité, environnement, suivi-évaluation et digitalisation des processus.</p>
       <div class="ctas">
         <a class="btn btn-primary" href="#projets" data-scroll="projets">Découvrir mes projets <svg aria-hidden="true"><use href="#arrow"/></svg></a>
         <a class="btn btn-ghost js-cv" href="#">Télécharger mon CV <svg aria-hidden="true"><use href="#dl"/></svg></a>
       </div>
-      <div class="who">
-        <span class="who-ico" aria-hidden="true"><svg><use href="#i-user"/></svg></span>
-        <div><strong>Marietou Diop</strong><span>Data analyst — suivi-évaluation & digitalisation</span><span class="upd">Institut Pasteur de Dakar · Dakar, Sénégal</span></div>
-      </div>
+      <ul class="proofs" aria-label="Repères">
+        <li><b>Institut Pasteur de Dakar</b><span>DPC · DRO</span></li>
+        <li><b>ISO 9001 & 14001</b><span>Certifiée</span></li>
+        <li><b>2 × 1<sup>er</sup> prix</b><span>UNESCO · Rio Digital</span></li>
+      </ul>
       <a class="scroll-cue" href="#a-propos" data-scroll="a-propos"><i aria-hidden="true"></i>Découvrir le parcours</a>
     </div>
     <div class="cover-art">
       <div class="disc" aria-hidden="true"></div>
       <div class="photo"><img src="photo.jpg" alt="Portrait de Marietou Diop" width="400" height="500" decoding="async"></div>
+      <span class="float f1" aria-hidden="true"><i></i>Data analyst · IPD</span>
+      <span class="float f2" aria-hidden="true"><b>ISO</b>9001 · 14001</span>
     </div>
   </div>
 </section>
